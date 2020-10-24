@@ -51,12 +51,11 @@ pesquisa e aprendizado dos tópicos pertinentes:
 </p>
 <p>
         1. ORACLE. Lesson: Basic I/O. The Java™Tutorial > Essential Classes.
-Disponível em: <https://docs.oracle.com/javase/tutorial/essential/io/>.
+Disponível em: https://docs.oracle.com/javase/tutorial/essential/io/
 </p>
 <p>
         2. ORACLE. ProcessBuilder (Java SE 11 & JDK 11). Disponível em:
-<https://docs.
-oracle.com/en/java/javase/11/docs/api/java.base/java/lang/ProcessBuilder. html>.
+https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/ProcessBuilder.html
 </p>
 <p>
         3. TANENBAUM, Andrew S. Sistemas operacionais modernos. Rio de Janeiro:
@@ -217,9 +216,10 @@ implementado e funcional, em um sistema com as seguintes características:
 
 <p style="text-align: right">
 • mesg_do_dia é um programa que escreve “The only way around is through.” e retorna 0 </p>
-        • falha_arbitraria é um programa que escreve “Invalid arguments. Please, RTFM.” e retorna 1 (erro!) 
+• falha_arbitraria é um programa que escreve “Invalid arguments. Please, RTFM.” e retorna 1 (erro!) 
 
-    Transcrição do uso: 
+Transcrição do uso: 
+
         professor#1001:/home/professor/% relogio 
         Sao 14:45 de 20/05/2014. 
         professor#1001:/home/professor/% la 
@@ -255,27 +255,31 @@ implementado e funcional, em um sistema com as seguintes características:
         ERRO: o programa indicou termino com falha! 
         professor#1001:/home/professor/% encerrar
 
-    **5.1 mesg_do_dia e falha_arbitraria **
-    Ambos programas são escritos em linguagem C. O código de mesg_do_dia.c é: 
+
+<p>
+    <strong>5.1 mesg_do_dia e falha_arbitraria </strong>
+</p>
+Ambos programas são escritos em linguagem C. O código de mesg_do_dia.c é: 
     #include &lt;stdio.h> 
     int main() { 
-printf("The only way around is through.\n"); 
+    printf("The only way around is through.\n"); 
     return 0; 
     } 
 
-    O código de falha_arbitraria.c é: 
+O código de falha_arbitraria.c é: 
 
     #include &lt;stdio.h> 
     int main() { 
-printf("Invalid arguments. Please, RTFM.\n");
+    printf("Invalid arguments. Please, RTFM.\n");
     return 1; 
     } 
 
-    Para compilar ambos, é necessário ter instalado no computador um compilador C (gcc ou clang, como sugestão) e executar os comandos 
+Para compilar ambos, é necessário ter instalado no computador um compilador C (gcc ou clang, como sugestão) e executar os comandos 
+
         gcc -o mesg_do_dia mesg_do_dia.c 
         gcc -o falha_arbitraria falha_arbitraria.c 
 
-    ou 
+ou 
 
         clang -o mesg_do_dia mesg_do_dia.c 
         clang -o falha_arbitraria falha_arbitraria.c
